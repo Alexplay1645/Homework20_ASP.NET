@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0 20px;
+    background: #f5f7fb;
+    color: #222;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    background: #2b6cb0;
+    color: white;
+    padding: 12px 20px;
+    align-items: center;
+}
+
+    .nav a, .nav .brand {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+.container {
+    max-width: 900px;
+    margin: 24px auto;
+    background: #fff;
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.create-form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+    .create-form input[type="text"],
+    .create-form input[type="search"],
+    .create-form textarea {
+        padding: 8px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        flex: 1;
+    }
+
+    .create-form button {
+        background: #2b6cb0;
+        color: #fff;
+        border: none;
+        padding: 8px 12px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+.todo-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+    .todo-table th, .todo-table td {
+        padding: 10px;
+        border-bottom: 1px solid #eee;
+        text-align: left;
+    }
+
+    .todo-table tr.completed td {
+        text-decoration: line-through;
+        color: #888;
+    }
+
+.validation-summary {
+    color: #c53030;
+    margin-bottom: 10px;
+}
+
+button {
+    cursor: pointer;
+}

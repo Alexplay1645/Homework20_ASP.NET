@@ -1,0 +1,20 @@
+﻿@page "{id:int}"
+@model Homework20_ASP.NET.Pages.DeleteModel
+@{
+    ViewData["Title"] = "Delete";
+}
+
+<div class="container">
+    <h2>Удалить задачу</h2>
+
+    <div>
+        <h3>@Model.Item.Title</h3>
+        <p>@Model.Item.Description</p>
+        <p>Создано: @Model.Item.CreatedAt.ToLocalTime().ToString("G")</p>
+
+        <form method="post">
+            <button type="submit">Удалить</button>
+            <a asp-page="/Index">Отмена</a>
+        </form>
+    </div>
+</div>
